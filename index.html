@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gummy Candy Product Feedback Survey</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1 id="title">Orange & Pomelo Peel Gummy Candy Survey Form</h1>
+    <p id="description">Please help us improve our product by answering this quick feedback survey.</p>
+  </header>
+
+  <main class="container">
+    <form id="survey-form">
+
+      <div class="form-row">
+        <label id="name-label" for="name">Name</label>
+        <input id="name" type="text" placeholder="Enter your name" required />
+      </div>
+
+      <div class="form-row">
+        <label id="email-label" for="email">Email</label>
+        <input id="email" type="email" placeholder="Enter your email" required />
+      </div>
+
+      <div class="form-row">
+        <label id="number-label" for="number">Age</label>
+        <input id="number" type="number" min="5" max="100" placeholder="Age" required />
+      </div>
+
+      <div class="form-row">
+        <label for="dropdown">Have you tasted the gummy candy?</label>
+        <select id="dropdown" required>
+          <option value="">Select an option</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <fieldset class="form-row">
+        <legend>Taste Rating</legend>
+        <label><input type="radio" name="taste" value="excellent" required /> Excellent</label>
+        <label><input type="radio" name="taste" value="good" /> Good</label>
+        <label><input type="radio" name="taste" value="average" /> Average</label>
+        <label><input type="radio" name="taste" value="poor" /> Poor</label>
+      </fieldset>
+
+      <fieldset class="form-row">
+        <legend>What did you like? (Check all that apply)</legend>
+        <label><input type="checkbox" name="like" value="natural" /> Natural flavor</label>
+        <label><input type="checkbox" name="like" value="eco" /> Fruit peel based</label>
+        <label><input type="checkbox" name="like" value="texture" /> Texture</label>
+        <label><input type="checkbox" name="like" value="low-sugar" /> Low sugar</label>
+      </fieldset>
+
+      <fieldset class="form-row">
+        <legend>What do you like more?</legend>
+        <label><input type="radio" name="preferred-peel" value="orange" required /> Orange peel</label>
+        <label><input type="radio" name="preferred-peel" value="pomelo" /> Pomelo peel</label>
+        <input type="text" name="why-preferred" placeholder="Why?" />
+      </fieldset>        
+
+      <fieldset class="form-row">
+        <legend>Which characteristics should be improved? (Check all that apply)</legend>
+        <label><input type="checkbox" name="improve" value="flavor" /> Flavor</label>
+        <label><input type="checkbox" name="improve" value="sweetness" /> Sweetness</label>
+        <label><input type="checkbox" name="improve" value="texture" /> Texture</label>
+        <label><input type="checkbox" name="improve" value="aroma" /> Aroma</label>
+        <label><input type="checkbox" name="improve" value="color" /> Color</label>
+        <label><input type="checkbox" name="improve" value="packaging" /> Packaging</label>
+      </fieldset>
+
+      <div class="form-row">
+        <label for="comments">Additional Comments</label>
+        <textarea id="comments" rows="5" placeholder="Your feedback..."></textarea>
+      </div>
+
+      <div class="form-row">
+        <button id="submit" type="submit">Submit</button>
+      </div>
+
+    </form>
+  </main>
+
+  <script>
+  const form = document.getElementById('survey-form');
+
+  form.addEventListener('submit', function(event) {
+    event.preventDefault();
+    alert("Thank you for your feedback!"); 
+    form.reset(); 
+  });
+</script>
+
+</body>
+</html>
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gummy Candy Product Feedback Survey</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1 id="title">Orange & Pomelo Peel Gummy Candy Survey Form</h1>
+    <p id="description">Please help us improve our product by answering this quick feedback survey.</p>
+  </header>
+
+  <main class="container">
+    <form id="survey-form">
+
+      <div class="form-row">
+        <label id="name-label" for="name">Name</label>
+        <input id="name" type="text" placeholder="Enter your name" required />
+      </div>
+
+      <div class="form-row">
+        <label id="email-label" for="email">Email</label>
+        <input id="email" type="email" placeholder="Enter your email" required />
+      </div>
+
+      <div class="form-row">
+        <label id="number-label" for="number">Age</label>
+        <input id="number" type="number" min="5" max="100" placeholder="Age" required />
+      </div>
+
+      <div class="form-row">
+        <label for="dropdown">Have you tasted the gummy candy?</label>
+        <select id="dropdown" required>
+          <option value="">Select an option</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <fieldset class="form-row">
+        <legend>Taste Rating</legend>
+        <label><input type="radio" name="taste" value="excellent" required /> Excellent</label>
+        <label><input type="radio" name="taste" value="good" /> Good</label>
+        <label><input type="radio" name="taste" value="average" /> Average</label>
+        <label><input type="radio" name="taste" value="poor" /> Poor</label>
+      </fieldset>
+
+      <fieldset class="form-row">
+        <legend>What did you like? (Check all that apply)</legend>
+        <label><input type="checkbox" name="like" value="natural" /> Natural flavor</label>
+        <label><input type="checkbox" name="like" value="eco" /> Fruit peel based</label>
+        <label><input type="checkbox" name="like" value="texture" /> Texture</label>
+        <label><input type="checkbox" name="like" value="low-sugar" /> Low sugar</label>
+      </fieldset>
+
+      <fieldset class="form-row">
+        <legend>What do you like more?</legend>
+        <label><input type="radio" name="preferred-peel" value="orange" required /> Orange peel</label>
+        <label><input type="radio" name="preferred-peel" value="pomelo" /> Pomelo peel</label>
+        <input type="text" name="why-preferred" placeholder="Why?" />
+      </fieldset>        
+
+      <fieldset class="form-row">
+        <legend>Which characteristics should be improved? (Check all that apply)</legend>
+        <label><input type="checkbox" name="improve" value="flavor" /> Flavor</label>
+        <label><input type="checkbox" name="improve" value="sweetness" /> Sweetness</label>
+        <label><input type="checkbox" name="improve" value="texture" /> Texture</label>
+        <label><input type="checkbox" name="improve" value="aroma" /> Aroma</label>
+        <label><input type="checkbox" name="improve" value="color" /> Color</label>
+        <label><input type="checkbox" name="improve" value="packaging" /> Packaging</label>
+      </fieldset>
+
+      <div class="form-row">
+        <label for="comments">Additional Comments</label>
+        <textarea id="comments" rows="5" placeholder="Your feedback..."></textarea>
+      </div>
+
+      <div class="form-row">
+        <button id="submit" type="submit">Submit</button>
+      </div>
+
+    </form>
+  </main>
+
+  <script>
+  const form = document.getElementById('survey-form');
+
+  form.addEventListener('submit', function(event) {
+    event.preventDefault();
+    alert("Thank you for your feedback!"); 
+    form.reset(); 
+  });
+</script>
+
+</body>
+</html>
+>>>>>>> efc422f39d8286607a5f381670e2abf336655f58
